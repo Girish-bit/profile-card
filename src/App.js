@@ -1,15 +1,14 @@
 import React from 'react';
 import ProfileCard from './ProfileCard';
-import './App.css'
+import './App.css';
 
 const App = () => {
   return (
     <div className="App">
       <ProfileCard
-        name="vtucircle"
-        bio="vtucircle is the website which provides all the required VTU notes, syllabus, model papers, previous 
-             year papers of 2021 | 2022 scheme for BE students."
-        profilePicture="https://vtucircle.com/wp-content/uploads/2024/11/cropped-vtucircle_icon-1.png"
+        name="Girish G"
+        bio="CSE student, startup founder, and hackathon team lead. Founder of Blueforge Digital, passionate about building scalable tech solutions, leading innovative teams, and turning ideas into impactful products."
+        profilePicture="giri.png" // replace with your real image
       />
     </div>
   );
